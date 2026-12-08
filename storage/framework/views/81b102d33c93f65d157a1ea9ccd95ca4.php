@@ -10,7 +10,7 @@
 </head>
 <body>
 
-    <!-- NAVBAR -->
+   
     <nav class="navbar">
         <div class="logo">
             <img src="<?php echo e(asset('images/logorpl.jpeg')); ?>" alt="Logo PPLG">
@@ -18,9 +18,9 @@
         </div>
 
         <ul class="nav-menu">
-            <li><a href="<?php echo e(route('dashboard')); ?>" class="active">Dashboard</a></li>
-            <li><a href="#">Data Guru</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="<?php echo e(route('dashboard')); ?>" class="<?php echo e(request()->routeIs('dashboard') ? 'active' : ''); ?>">Dashboard</a></li>
+            <li><a href="<?php echo e(route('dataguru')); ?>" class="<?php echo e(request()->routeIs('dataguru') ? 'active' : ''); ?>">Data Guru</a></li>
+            <li><a href="<?php echo e(route('dataguru')); ?>" class="<?php echo e(request()->routeIs('about') ? 'active' : ''); ?>">About</a></li>
         </ul>
     </nav>
 

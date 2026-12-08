@@ -1,18 +1,17 @@
 
-/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
+.body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f5f6f6;
     padding: 26px;
 }
 
-/* NAVBAR */
+
 .navbar {
     width: 100%;
     height: 53px;
@@ -30,8 +29,8 @@ body {
 }
 
 .logo img {
-    width: 55px;
-    height: 45px;
+    width: 50px;
+    height: 40px;
     object-fit: contain;
 }
 
@@ -63,7 +62,7 @@ body {
     background-color: #e5e5e5;
 }
 
-/* HERO */
+
 .hero {
     width: 100%;
     min-height: 172px;
@@ -95,7 +94,7 @@ body {
     object-fit: cover;
 }
 
-/* GALLERY */
+
 .gallery {
     min-height: 310px;
     background-color: #fafafa;
@@ -119,7 +118,7 @@ body {
     object-fit: cover;
 }
 
-/* POSISI GAMBAR */
+
 .card-one {
     margin-top: 0;
 }
@@ -132,7 +131,7 @@ body {
     margin-top: 125px;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
 
     body {

@@ -10,7 +10,7 @@
 </head>
 <body>
 
-    <!-- NAVBAR -->
+   
     <nav class="navbar">
         <div class="logo">
             <img src="{{ asset('images/logorpl.jpeg') }}" alt="Logo PPLG">
@@ -18,9 +18,9 @@
         </div>
 
         <ul class="nav-menu">
-            <li><a href="{{ route('dashboard') }}" class="active">Dashboard</a></li>
-            <li><a href="#">Data Guru</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'active' : '' }}">Dashboard</a></li>
+            <li><a href="{{ route('dataguru') }}" class="{{ request()->routeIs('dataguru') ? 'active' : '' }}">Data Guru</a></li>
+            <li><a href="{{ route('dataguru') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">About</a></li>
         </ul>
     </nav>
 
